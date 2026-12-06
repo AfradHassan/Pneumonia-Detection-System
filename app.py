@@ -119,4 +119,4 @@ if uploaded_file is not None:
 
 st.divider()
 
-st.caption("Pneumonia Detection System | Student Research Project")
+st.caption("Pneumonia Detection System | Student Research Project | Developed by Afrad Hassan & Tanzim Hossain | East Delta University")
