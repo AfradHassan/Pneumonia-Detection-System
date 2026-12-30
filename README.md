@@ -1,44 +1,26 @@
 # Pneumonia Detection System
 
-## Project Overview
-A deep learning-based chest X-ray image classification
-system using MobileNetV2 and TensorFlow/Keras.
+A web app that classifies chest X-ray images as **Normal** or **Viral Pneumonia** using MobileNetV2, TensorFlow/Keras and Streamlit.
 
-The application classifies X-ray images into two classes:
-- NORMAL
-- VIRAL PNEUMONIA
+**[Live demo](https://pneumonia-detection-system-edu.streamlit.app/)**
 
 ## Dataset
-- Total Images: 2,350
-- Normal: 1,250
-- Viral Pneumonia: 1,100
-- Source: Mendeley Data
 
-## Technologies
-- Python
-- TensorFlow/Keras
-- MobileNetV2
-- NumPy
-- Pillow
-- Streamlit
-
-## Features
-- Upload chest X-ray images
-- Image classification
-- Prediction confidence score
-- Class probability display
+2,350 chest X-ray images from Mendeley Data (1,250 Normal, 1,100 Viral Pneumonia).
 
 ## Run Locally
 
-Install dependencies:
+Requires Python 3.12 or newer.
 
+```bash
 pip install -r requirements.txt
-
-Run application:
-
 streamlit run app.py
+```
+
+## Authors
+
+Afrad Hassan and Tanzin Hossain, East Delta University
 
 ## Disclaimer
-This is an academic research prototype.
-It is not intended for clinical diagnosis or
-medical decision-making.
+
+This is an academic project, not a medical tool. Do not use it for diagnosis or treatment.
